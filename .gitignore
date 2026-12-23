@@ -77,3 +77,4 @@ yarn-error.log
 # imza bilgisi
 android/keystore.properties
 *.apk
+!apk/*.apk

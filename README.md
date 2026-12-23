@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/icon.png" width="96" alt="Namaz Takip app icon"></p>
 <h1 align="center">Namaz Takip</h1>
 <p align="center">An offline Android app for tracking the five daily prayers and missed (kaza) prayers.</p>
-<p align="center"><a href="../../releases/latest"><b>Download the APK</b></a></p>
+<p align="center"><a href="apk/NamazTakip-1.2.apk"><b>Download the APK</b></a></p>
 
 <p align="center"><a href="docs/demo.mp4"><img src="docs/demo.gif" width="280" alt="App walkthrough: marking prayers, the calendar, the weekly grid, charts and makeup prayers"></a></p>
 <p align="center"><a href="docs/demo.mp4">Watch the video (MP4)</a></p>
@@ -30,7 +30,7 @@ The screenshots and video use sample data.
 
 ## Install
 
-1. Download the APK from the [latest release](../../releases/latest). It needs Android 7.0 or later on an ARM phone.
+1. Download [NamazTakip-1.2.apk](apk/NamazTakip-1.2.apk). It needs Android 7.0 or later on an ARM phone.
 2. Open it and allow installation from this source if Android asks.
 
 Install new versions over the old one to keep your records. Uninstalling the app deletes them, and there is no cloud backup.
